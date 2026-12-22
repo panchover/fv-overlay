@@ -1,2 +1,45 @@
-# fv-overlay
-FV Overlay para asseto corsa
+# FV Overlay
+
+**Overlays y spotter con voz para Assetto Corsa e iRacing.** Gratis, en español y en 7 idiomas.
+
+### ⬇️ [Descargar la última versión](https://github.com/panchover/fv-overlay/releases/latest)
+
+Bajá **FVOverlay_Compartir.zip**, abrilo y hacé doble clic en **Instalar FV Overlay**. Después, las actualizaciones llegan solas desde el panel.
+
+![FV Overlay en carrera](capturas/01_carrera.png)
+
+## Standings: 8 estilos
+
+Clásico, Completo y seis más: Tira de TV, Carrera, Limpio, Tarjetas, Barras de distancia y Por clases. En cada uno elegís qué datos van al lado del nombre (número, bandera, última y mejor vuelta, intervalo, gap, puestos ganados, BOX) y cómo se escribe el nombre: completo, F.Apellido, apellido, nombre o 3 letras. Podés mostrar uno simple en el stream y tener otro con toda la info para vos.
+
+![Estilos de Standings](capturas/02_standings.png)
+
+## Pedales / Inputs y Delta
+
+Nueve estilos de pedales en un solo módulo, con marcha, velocidad, volante y luces de cambio. El Delta Tablero trae su propio fondo y se lee en cualquier lugar: la vuelta estimada, el delta en verde o rojo y la vuelta contra la que estás girando.
+
+![Pedales, Inputs y Delta](capturas/03_pedales_delta.png)
+
+## Y mucho más
+
+Tiempos con parciales, combustible, historial y gráfico de vueltas, clima, gomas, cara a cara, eventos de carrera, mapa, radar, banderas, dashboard, pit window y un **spotter que te habla**: autos al lado, banderas, combustible y diferencias.
+
+![Más módulos](capturas/04_modulos.png)
+
+## Todo desde un panel
+
+Prendés, apagás y ubicás cada overlay. Elegís estilo, datos, tamaño, opacidad, letra y teclas (también botones del volante). Guardás perfiles por auto o por liga. Funciona con OBS.
+
+![Panel de control](capturas/05_panel.png)
+
+## Qué necesitás
+
+- Windows 10 u 11.
+- **Assetto Corsa** con Custom Shaders Patch (CSP) 0.2 o más nuevo, y/o **iRacing** (no necesita nada extra).
+- El juego en ventana sin bordes (Borderless).
+
+*Las fotos usan los datos de prueba del programa: los pilotos son inventados.*
+
+---
+
+**English:** FV Overlay is a free set of overlays and a voice spotter for Assetto Corsa and iRacing, in 7 languages. [Download the latest version](https://github.com/panchover/fv-overlay/releases/latest), open **FVOverlay_Compartir.zip** and run **Instalar FV Overlay**.
