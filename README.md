@@ -14,6 +14,12 @@ Clásico, Completo y seis más: Tira de TV, Carrera, Limpio, Tarjetas, Barras de
 
 ![Estilos de Standings](capturas/02_standings.png)
 
+## Acomodá cada dato donde quieras
+
+En cada overlay abrís **Acomodar los datos** y arrastrás lo que quieras ver: combustible, vuelta, temperaturas, hora y más, arriba o abajo, a la izquierda, al centro o a la derecha. En Standings y Relatives también elegís el orden de las columnas. Con un clic en un dato elegís cómo se escribe.
+
+![Cuadro para acomodar los datos](capturas/06_acomodar.png)
+
 ## Pedales / Inputs y Delta
 
 Nueve estilos de pedales en un solo módulo, con marcha, velocidad, volante y luces de cambio. El Delta Tablero trae su propio fondo y se lee en cualquier lugar: la vuelta estimada, el delta en verde o rojo y la vuelta contra la que estás girando.
