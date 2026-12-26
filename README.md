@@ -1,6 +1,6 @@
 # FV Overlay
 
-**Overlays y spotter con voz para Assetto Corsa e iRacing.** Gratis, en español y en 7 idiomas.
+**Overlays y spotter con voz para Assetto Corsa e iRacing.** En español y en 7 idiomas. En iRacing es gratis; en Assetto Corsa tenés 7 días de prueba y después pedís acceso desde el programa.
 
 ### ⬇️ [Descargar la última versión](https://github.com/panchover/fv-overlay/releases/latest)
 
@@ -38,6 +38,10 @@ Prendés, apagás y ubicás cada overlay. Elegís estilo, datos, tamaño, opacid
 
 ![Panel de control](capturas/05_panel.png)
 
+## Registro para Assetto Corsa
+
+Los primeros 7 días funciona todo, sin registrarte. Para seguir, tocá **Registro** abajo del panel, completá tus datos y tocá **Pedir acceso**. Cuando te aprueban, se activa solo. Tus datos se usan solo para darte el acceso y avisarte. En iRacing no hace falta registrarse.
+
 ## Qué necesitás
 
 - Windows 10 u 11.
@@ -48,4 +52,4 @@ Prendés, apagás y ubicás cada overlay. Elegís estilo, datos, tamaño, opacid
 
 ---
 
-**English:** FV Overlay is a free set of overlays and a voice spotter for Assetto Corsa and iRacing, in 7 languages. [Download the latest version](https://github.com/panchover/fv-overlay/releases/latest), open **FVOverlay_Compartir.zip** and run **Instalar FV Overlay**.
+**English:** FV Overlay is a set of overlays and a voice spotter for Assetto Corsa and iRacing, in 7 languages. It is free in iRacing. In Assetto Corsa you get a 7-day trial and then request access from the program (**Registro** button). [Download the latest version](https://github.com/panchover/fv-overlay/releases/latest), open **FVOverlay_Compartir.zip** and run **Instalar FV Overlay**.
