@@ -26,6 +26,18 @@ Nueve estilos de pedales en un solo módulo, con marcha, velocidad, volante y lu
 
 ![Pedales, Inputs y Delta](capturas/03_pedales_delta.png)
 
+## Estrategia, peligro y clasificación
+
+**Estrategia**: entre qué vueltas parar y tu puesto real. **Peligro**: auto parado o lento adelante y uno más rápido atrás. **Gomas a futuro**, **Dónde perdés** y **Clasificación**, con la última salida de boxes. Son datos: decidís vos.
+
+![Estrategia, peligro y clasificación](capturas/07_estrategia.png)
+
+## Para mirar en boxes (Assetto Corsa)
+
+Al entrar al garage se abre **Info de la pista**, con el mapa, la línea más rápida y cómo es cada curva. La pestaña **Piloto** tiene ocho herramientas: rival por curva, comparar setups, frenada, balance, constancia, clasificación, presión de gomas y largada. La pestaña **Trazada** compara tu línea con la más rápida.
+
+![Info de la pista y herramientas del piloto](capturas/08_piloto.png)
+
 ## Y mucho más
 
 Tiempos con parciales, combustible, historial y gráfico de vueltas, clima, gomas, cara a cara, eventos de carrera, mapa, radar, banderas, dashboard, pit window y un **spotter que te habla**: autos al lado, banderas, combustible y diferencias.
@@ -34,7 +46,7 @@ Tiempos con parciales, combustible, historial y gráfico de vueltas, clima, goma
 
 ## Todo desde un panel
 
-Prendés, apagás y ubicás cada overlay. Elegís estilo, datos, tamaño, opacidad, letra y teclas (también botones del volante). Guardás perfiles por auto o por liga. Funciona con OBS.
+La portada tiene la foto de cada overlay y su interruptor. Tocás uno y elegís estilo, datos, tamaño, opacidad, letra y teclas (también botones del volante o de una botonera). Guardás perfiles por auto o por liga. Funciona con OBS.
 
 ![Panel de control](capturas/05_panel.png)
 
