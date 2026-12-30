@@ -8,6 +8,17 @@ Bajá **FVOverlay_Compartir.zip**, abrilo y hacé doble clic en **Instalar FV Ov
 
 ![FV Overlay en carrera](capturas/01_carrera.png)
 
+### 📖 [Cómo se usa, con dibujos](https://github.com/panchover/fv-overlay/releases/download/v3.14.1/Como_se_usa_FV_Overlay.html)
+
+Bajalo y abrilo con doble clic: se abre en tu navegador y podés tocar las teclas para ver qué hace cada una.
+
+## Miralo en un minuto
+
+| | |
+|---|---|
+| [![Qué es FV Overlay](videos/1_fv_overlay.jpg)](videos/1_fv_overlay.mp4)<br>**Qué es FV Overlay** | [![Una tecla y listo](videos/2_una_tecla_y_listo.jpg)](videos/2_una_tecla_y_listo.mp4)<br>**Una tecla y listo** |
+| [![Para el que transmite](videos/3_para_el_que_transmite.jpg)](videos/3_para_el_que_transmite.mp4)<br>**Para el que transmite** | [![Trazada: dónde perdés tiempo](videos/4_trazada.jpg)](videos/4_trazada.mp4)<br>**Trazada: dónde perdés tiempo** |
+
 ## Standings: 8 estilos
 
 Clásico, Completo y seis más: Tira de TV, Carrera, Limpio, Tarjetas, Barras de distancia y Por clases. En cada uno elegís qué datos van al lado del nombre (número, bandera, última y mejor vuelta, intervalo, gap, puestos ganados, BOX) y cómo se escribe el nombre: completo, F.Apellido, apellido, nombre o 3 letras. Podés mostrar uno simple en el stream y tener otro con toda la info para vos.
