@@ -1,19 +1,3 @@
-
-
-https://github.com/user-attachments/assets/31418896-8166-4c45-ad9e-f8acca36a5a0
-
-
-
-https://github.com/user-attachments/assets/078fad15-42c9-41b0-a1ca-4e525ddbe14a
-
-
-
-https://github.com/user-attachments/assets/7fbed9b6-2109-4f4b-829b-72eac660111f
-
-
-
-https://github.com/user-attachments/assets/97940c74-566e-43a2-95b3-a6e0bfbdf3d4
-
 # FV Overlay
 
 **Overlays y spotter con voz para Assetto Corsa e iRacing.** En español y en 7 idiomas. En iRacing es gratis; en Assetto Corsa tenés 7 días de prueba y después pedís acceso desde el programa.
@@ -30,12 +14,23 @@ Bajalo y abrilo con doble clic: se abre en tu navegador y podés tocar las tecla
 
 ## Miralo en un minuto
 
-Tocá un video para bajarlo y abrilo con doble clic. Duran menos de un minuto.
+Tocá play y se ven acá mismo. Tienen sonido.
 
-| | |
-|---|---|
-| [![Qué es FV Overlay](videos/1_fv_overlay.jpg)](https://github.com/panchover/fv-overlay/raw/main/videos/1_fv_overlay.mp4)<br>**Qué es FV Overlay** | [![Una tecla y listo](videos/2_una_tecla_y_listo.jpg)](https://github.com/panchover/fv-overlay/raw/main/videos/2_una_tecla_y_listo.mp4)<br>**Una tecla y listo** |
-| [![Para el que transmite](videos/3_para_el_que_transmite.jpg)](https://github.com/panchover/fv-overlay/raw/main/videos/3_para_el_que_transmite.mp4)<br>**Para el que transmite** | [![Trazada: dónde perdés tiempo](videos/4_trazada.jpg)](https://github.com/panchover/fv-overlay/raw/main/videos/4_trazada.mp4)<br>**Trazada: dónde perdés tiempo** |
+### Qué es FV Overlay
+
+https://github.com/user-attachments/assets/97940c74-566e-43a2-95b3-a6e0bfbdf3d4
+
+### Una tecla y listo
+
+https://github.com/user-attachments/assets/7fbed9b6-2109-4f4b-829b-72eac660111f
+
+### Para el que transmite
+
+https://github.com/user-attachments/assets/078fad15-42c9-41b0-a1ca-4e525ddbe14a
+
+### Trazada: dónde perdés tiempo
+
+https://github.com/user-attachments/assets/31418896-8166-4c45-ad9e-f8acca36a5a0
 
 ## Standings: 8 estilos
 
