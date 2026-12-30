@@ -14,10 +14,12 @@ Bajalo y abrilo con doble clic: se abre en tu navegador y podés tocar las tecla
 
 ## Miralo en un minuto
 
+Tocá un video para bajarlo y abrilo con doble clic. Duran menos de un minuto.
+
 | | |
 |---|---|
-| [![Qué es FV Overlay](videos/1_fv_overlay.jpg)](videos/1_fv_overlay.mp4)<br>**Qué es FV Overlay** | [![Una tecla y listo](videos/2_una_tecla_y_listo.jpg)](videos/2_una_tecla_y_listo.mp4)<br>**Una tecla y listo** |
-| [![Para el que transmite](videos/3_para_el_que_transmite.jpg)](videos/3_para_el_que_transmite.mp4)<br>**Para el que transmite** | [![Trazada: dónde perdés tiempo](videos/4_trazada.jpg)](videos/4_trazada.mp4)<br>**Trazada: dónde perdés tiempo** |
+| [![Qué es FV Overlay](videos/1_fv_overlay.jpg)](https://github.com/panchover/fv-overlay/raw/main/videos/1_fv_overlay.mp4)<br>**Qué es FV Overlay** | [![Una tecla y listo](videos/2_una_tecla_y_listo.jpg)](https://github.com/panchover/fv-overlay/raw/main/videos/2_una_tecla_y_listo.mp4)<br>**Una tecla y listo** |
+| [![Para el que transmite](videos/3_para_el_que_transmite.jpg)](https://github.com/panchover/fv-overlay/raw/main/videos/3_para_el_que_transmite.mp4)<br>**Para el que transmite** | [![Trazada: dónde perdés tiempo](videos/4_trazada.jpg)](https://github.com/panchover/fv-overlay/raw/main/videos/4_trazada.mp4)<br>**Trazada: dónde perdés tiempo** |
 
 ## Standings: 8 estilos
 
