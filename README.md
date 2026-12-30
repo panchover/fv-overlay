@@ -1,3 +1,19 @@
+
+
+https://github.com/user-attachments/assets/31418896-8166-4c45-ad9e-f8acca36a5a0
+
+
+
+https://github.com/user-attachments/assets/078fad15-42c9-41b0-a1ca-4e525ddbe14a
+
+
+
+https://github.com/user-attachments/assets/7fbed9b6-2109-4f4b-829b-72eac660111f
+
+
+
+https://github.com/user-attachments/assets/97940c74-566e-43a2-95b3-a6e0bfbdf3d4
+
 # FV Overlay
 
 **Overlays y spotter con voz para Assetto Corsa e iRacing.** En español y en 7 idiomas. En iRacing es gratis; en Assetto Corsa tenés 7 días de prueba y después pedís acceso desde el programa.
